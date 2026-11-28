@@ -464,5 +464,20 @@
 {"id": "p-je-ne-sais-quoi", "fr": "je ne sais quoi", "en": "I don’t know what (un je-ne-sais-quoi = a certain something)", "cat": "Phrases: Out & About", "kind": "phrase"},
 {"id": "p-il-s-est-casse", "fr": "il s’est cassé", "en": "it broke", "cat": "Phrases: The Past", "kind": "phrase"},
 {"id": "p-tu-te-sens-reveille", "fr": "tu te sens réveillé", "en": "you feel awake", "cat": "Phrases: Small Talk", "kind": "phrase"},
-{"id": "p-ton-frere-arrive-a-six-heures", "fr": "ton frère arrive à six heures", "en": "your brother arrives at six", "cat": "Phrases: Small Talk", "kind": "phrase"}
+{"id": "p-ton-frere-arrive-a-six-heures", "fr": "ton frère arrive à six heures", "en": "your brother arrives at six", "cat": "Phrases: Small Talk", "kind": "phrase"},
+{"id": "la-petite-fille", "fr": "la petite-fille", "en": "granddaughter", "cat": "Family", "kind": "noun", "g": "f"},
+{"id": "le-petit-fils", "fr": "le petit-fils", "en": "grandson", "cat": "Family", "kind": "noun", "g": "m"},
+{"id": "la-climatisation", "fr": "la climatisation", "en": "air conditioning", "cat": "Travel & Transport", "kind": "noun", "g": "f"},
+{"id": "l-hotesse-de-l-air", "fr": "l’hôtesse de l’air", "en": "flight attendant (female)", "cat": "Travel & Transport", "kind": "noun", "g": "f"},
+{"id": "le-steward", "fr": "le steward", "en": "flight attendant (male)", "cat": "Travel & Transport", "kind": "noun", "g": "m"},
+{"id": "le-pilote", "fr": "le pilote", "en": "pilot", "cat": "Travel & Transport", "kind": "noun", "g": "m"},
+{"id": "la-couverture", "fr": "la couverture", "en": "blanket", "cat": "Travel & Transport", "kind": "noun", "g": "f", "ex": {"fr": "C’est ma couverture", "en": "It’s my blanket"}},
+{"id": "le-pain-perdu", "fr": "le pain perdu", "en": "French toast", "cat": "Food & Drink", "kind": "noun", "g": "m"},
+{"id": "le-bonbon", "fr": "le bonbon", "en": "sweet / candy", "cat": "Food & Drink", "kind": "noun", "g": "m"},
+{"id": "le-t-shirt", "fr": "le t-shirt", "en": "T-shirt", "cat": "Clothing & Accessories", "kind": "noun", "g": "m"},
+{"id": "la-jupe", "fr": "la jupe", "en": "skirt", "cat": "Clothing & Accessories", "kind": "noun", "g": "f"},
+{"id": "gris", "fr": "gris / grise", "en": "grey", "cat": "Colours", "kind": "word", "ex": {"fr": "Une chemise grise", "en": "A grey shirt"}},
+{"id": "le-dessin", "fr": "le dessin", "en": "drawing", "cat": "Hobbies & Leisure", "kind": "noun", "g": "m"},
+{"id": "la-tablette", "fr": "la tablette", "en": "tablet", "cat": "Everyday Objects", "kind": "noun", "g": "f"},
+{"id": "le-sommeil", "fr": "le sommeil", "en": "sleep (noun)", "cat": "Everyday Objects", "kind": "noun", "g": "m", "ex": {"fr": "J’ai sommeil", "en": "I’m sleepy"}}
 ]
