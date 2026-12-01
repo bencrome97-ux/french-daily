@@ -479,5 +479,14 @@
 {"id": "gris", "fr": "gris / grise", "en": "grey", "cat": "Colours", "kind": "word", "ex": {"fr": "Une chemise grise", "en": "A grey shirt"}},
 {"id": "le-dessin", "fr": "le dessin", "en": "drawing", "cat": "Hobbies & Leisure", "kind": "noun", "g": "m"},
 {"id": "la-tablette", "fr": "la tablette", "en": "tablet", "cat": "Everyday Objects", "kind": "noun", "g": "f"},
-{"id": "le-sommeil", "fr": "le sommeil", "en": "sleep (noun)", "cat": "Everyday Objects", "kind": "noun", "g": "m", "ex": {"fr": "J’ai sommeil", "en": "I’m sleepy"}}
+{"id": "le-sommeil", "fr": "le sommeil", "en": "sleep (noun)", "cat": "Everyday Objects", "kind": "noun", "g": "m", "ex": {"fr": "J’ai sommeil", "en": "I’m sleepy"}},
+{"id": "p-je-n-ai-pas-encore-recu-de-reponse", "fr": "je n’ai pas encore reçu de réponse", "en": "I haven’t received a reply yet", "cat": "Phrases: Small Talk", "kind": "phrase"},
+{"id": "p-j-arrive", "fr": "j’arrive", "en": "I’m coming / on my way", "cat": "Phrases: Small Talk", "kind": "phrase"},
+{"id": "p-tu-sors-avec-qui", "fr": "tu sors avec qui ?", "en": "who are you going out with?", "cat": "Phrases: Small Talk", "kind": "phrase"},
+{"id": "p-bof", "fr": "bof", "en": "meh", "cat": "Phrases: Reactions", "kind": "phrase"},
+{"id": "p-vous-avez-raison", "fr": "vous avez raison", "en": "you are right", "cat": "Phrases: Reactions", "kind": "phrase"},
+{"id": "p-j-ai-sommeil", "fr": "j’ai sommeil", "en": "I’m sleepy", "cat": "Phrases: Wants & Needs", "kind": "phrase"},
+{"id": "p-j-avais-envie-de-rentrer-chez-moi", "fr": "j’avais envie de rentrer chez moi", "en": "I wanted to go home", "cat": "Phrases: Wants & Needs", "kind": "phrase"},
+{"id": "p-tout-le-monde", "fr": "tout le monde", "en": "everyone (literally: all the world)", "cat": "Phrases: Out & About", "kind": "phrase"},
+{"id": "p-pendant-une-heure", "fr": "pendant une heure", "en": "for an hour", "cat": "Phrases: Out & About", "kind": "phrase"}
 ]
